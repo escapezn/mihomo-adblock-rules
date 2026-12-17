@@ -61,11 +61,6 @@ CLIENT_SOURCES = [
         "format": "domainset"
     },
     {
-        "name": "217heidai AdBlock Lite",
-        "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomolite.yaml",
-        "format": "yaml_list"
-    },
-    {
         "name": "AWAvenue Ads Classical",
         "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Classical.yaml",
         "format": "yaml_list"
